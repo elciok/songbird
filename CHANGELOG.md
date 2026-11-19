@@ -7,6 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.0] - 2026-11-19
+
+### Changed
+- Support Rails 8.0 and 8.1: `activerecord` and `railties` dependencies relaxed from `~> 7.0` to `>= 7.0, < 8.2`
+- Relaxed the `sqlite3` development dependency to `>= 1.7` (Rails 8 requires sqlite3 2.x)
+
+### Added
+- `gemfiles/` with Gemfiles for testing against Rails 7.2, 8.0 and 8.1
+
 ## [0.1.0] - 2025-01-05
 
 ### Added
@@ -35,5 +44,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Manual schema change execution
 - Migration SQL review and validation
 
-[Unreleased]: https://github.com/elciok/songbird/compare/v0.1.0...HEAD
+[Unreleased]: https://github.com/elciok/songbird/compare/v0.2.0...HEAD
+[0.2.0]: https://github.com/elciok/songbird/compare/v0.1.0...v0.2.0
 [0.1.0]: https://github.com/elciok/songbird/releases/tag/v0.1.0

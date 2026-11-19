@@ -35,11 +35,11 @@ Gem::Specification.new do |spec|
   spec.require_paths = ["lib"]
 
   # Runtime dependencies
-  spec.add_dependency "activerecord", "~> 7.0"
-  spec.add_dependency "railties", "~> 7.0"
+  spec.add_dependency "activerecord", ">= 7.0", "< 8.2"
+  spec.add_dependency "railties", ">= 7.0", "< 8.2"
 
   # Development dependencies
-  spec.add_development_dependency "sqlite3", "~> 1.7"
+  spec.add_development_dependency "sqlite3", ">= 1.7"
 
   # For more information and examples about making a new gem, check out our
   # guide at: https://bundler.io/guides/creating_gem.html

@@ -2,6 +2,11 @@
 
 Extract SQL statements from Rails migrations for manual review and execution. Perfect for debugging, review, or manual execution of schema changes.
 
+## Requirements
+
+- Ruby >= 3.1
+- Rails (ActiveRecord / Railties) 7.0 through 8.1
+
 ## Installation
 
 Add this line to your application's Gemfile:
@@ -103,7 +108,14 @@ Debug migration issues by reviewing the generated SQL before execution:
 
 ## Development
 
-After checking out the repo, run `bin/setup` to install dependencies. Then, run `rake spec` to run the tests. You can also run `bin/console` for an interactive prompt that will allow you to experiment.
+After checking out the repo, run `bin/setup` to install dependencies. Then, run `rake spec` to run the tests. To run the tests against a specific Rails version, use one of the Gemfiles in `gemfiles/`:
+
+```bash
+$ BUNDLE_GEMFILE=gemfiles/rails_8_0.gemfile bundle install
+$ BUNDLE_GEMFILE=gemfiles/rails_8_0.gemfile bundle exec rspec
+```
+
+You can also run `bin/console` for an interactive prompt that will allow you to experiment.
 
 To install this gem onto your local machine, run `bundle exec rake install`. To release a new version, update the version number in `version.rb`, and then run `bundle exec rake release`, which will create a git tag for the version, push git commits and the created tag, and push the `.gem` file to [rubygems.org](https://rubygems.org).
 
